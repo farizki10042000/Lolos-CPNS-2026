@@ -9,7 +9,9 @@ Aplikasi web latihan CPNS yang bisa dipasang di HP (PWA) dan berjalan offline.
 - **36 paket jabatan** (contoh: Pengawas Koperasi Ahli Pertama, Pengadministrasi Perkantoran, Analis Hukum, Pranata Komputer, Perawat, Bidan, Auditor).
 - **20 jurusan SKB**, total lebih dari 600 soal dengan pembahasan dan trik cepat.
 - **Prediksi soal 2026** (pola HOTS yang sering keluar).
-- **Video materi animasi** dengan narasi suara bahasa Indonesia dari perangkat, subtitle, kecepatan, layar penuh, dan kuis.
+- **78 video animasi**, termasuk **49 video Trik Jitu Pemecahan Soal** (numerik, verbal, figural, TWK, TKP, bahasa Inggris, SKB). Setiap video berisi trik, mantra hafalan, contoh soal langkah demi langkah, jebakan yang sering muncul, dan kuis.
+- **Suara**: narator bahasa Indonesia (otomatis memilih suara terbaik di perangkat, bisa diganti), musik latar yang mengecil saat narator bicara, dan efek suara. Subtitle, kecepatan, layar penuh.
+- **Contekan Trik Jitu**: semua trik dan mantra dalam satu halaman, dan tombol video trik muncul otomatis setelah menjawab soal.
 - Generator soal deret dan figural tanpa batas.
 - Streak harian, XP dan level, hitung mundur hari ujian, PIN akun, backup dan pulihkan progres.
 
